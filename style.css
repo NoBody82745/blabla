@@ -1,0 +1,475 @@
+* {
+    margin: 0;
+    transition: all 0.2s ease;	
+		font-family: "Lobster";
+}
+
+body {
+    background-color: #eeeeee;
+}
+
+/* navigation */
+
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    height: 80px;
+    font-size: 2.5vw;
+}
+
+.navflex {
+		position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #ffffff;
+    border-radius: 0 0 50px 50px;
+    width: 70%;
+    flex-wrap: wrap;
+    height: auto;
+    /* padding: 10px 20px; */
+		z-index: 1000000000;
+}
+
+.navflex a:hover {
+    color: #555555;
+}
+
+/* navigation */
+
+/* reklama */
+
+
+.reklflex {
+    display: flex;
+    width: 100%;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1%;
+}
+
+.rekldiv {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+    height: 315px;
+    background-image: url("/IMG/imgrekl.png");
+		background-position: center;
+		background-size: cover;
+
+    border-radius: 30px;
+}
+
+
+
+
+
+/* reklama */
+
+/* Menu */
+
+
+.menuflex {
+	display: flex;
+	flex-direction: column;
+  width: 100%;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+	margin-top: 1%;
+}
+
+.divcont {
+	display: flex;
+	flex-direction: column;
+	width: 70%;
+	height: 100%;
+	justify-content: center;
+	align-items: center;
+	background-color: #fff;
+	border-radius: 30px;
+	padding: 20px;
+	box-sizing: border-box;
+}
+
+.divcont h1 {
+	text-align: center;
+}
+
+.imglogotop {
+	width: 15%;
+	background-image: url("/IMG/Ava.png");
+	background-position: center;
+	background-size: contain;
+	background-repeat: no-repeat;
+	aspect-ratio: 1;
+	margin: 0 1% 1% 1%;
+}
+
+.gridgal {
+	display: grid;
+	width: 70%;
+	border-radius: 30px;
+	background-color: #fff;
+	grid-template-columns: repeat(4, 1fr);
+	margin-top: 1%;
+}
+
+.box {
+	border: solid 1px gray;
+}
+
+/* Menu */
+
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+/* Catalog */
+
+.divflex {
+    display: flex;
+    width: 100%;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1%;
+}
+
+.divflexflex {
+    display: flex;
+    flex-direction: row;
+    width: 70%;
+    height: 100%;
+    justify-content: space-between;
+}
+
+.menudiv1 {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+		width: 16%;
+    border-radius: 30px;
+}
+
+.btnctl {
+    width: 80%;
+    height: auto;
+    border: solid 2px #eeeeee;
+    background-color: #eeeeee;
+    border-radius: 8px;
+    margin-bottom: 6%;
+    font-size: 1.5vw;
+}
+
+.btnctl:hover {
+    position: relative;
+    bottom: 1px;
+    background-color: #f5f5f5;
+}
+
+button a {
+	cursor: default;
+}
+
+.hover:hover {
+    border: solid 2px #ffaaaa;
+}
+
+.menudiv2 {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    width: 75%;
+    height: 100%;
+    background-color: #ffffff;
+    border-radius: 30px;
+		margin-left: 25%;
+}
+
+.menudiv3 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color: #ffffff;
+    border-radius: 30px;
+}
+
+.ftrtxt {
+    margin: 2% 0 1% 6%;
+		font-size: 3vw;
+		scroll-margin-top: 100px;
+}
+
+/* Kartochka */
+
+.kartdiv {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+		align-items: center;
+    width: 30%;
+    height: 350px;
+    background-color: #e0e0e0;
+    border-radius: 25px;
+    margin: 1%;
+}
+/* 
+.kartdiv:hover {
+    position: relative;
+    bottom: 3px;
+    background-color: #f7f7f7;
+}
+
+.kartdiv:hover .imgkart {
+    position: relative;
+    bottom: 5px;
+    background-color: #dddddd;
+}
+
+
+.kartdiv:hover .btnkart{
+    background-color: #dddddd;
+} */
+
+.kart {
+    display: flex;
+    border-radius: 20px;
+    width: 95%;
+    height: 65%;
+}
+
+.imgkart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* width: 100%; */
+    border-radius: 20px;
+    background-color: #f8f7f2;
+
+}
+
+.imgkart img {
+    width: 100%;
+    object-fit: cover;
+		border-radius: 10%;
+}
+
+.txtkart {
+    display: flex;
+    width: 95%;
+    height: 15%;
+}
+
+.txtflex {
+    margin: 2%;
+    display: flex;
+    flex-direction: column;
+		font-size: 1vw;
+}
+
+.btnkartdiv {
+    display: flex;
+    border-radius: 20px;
+    background-color: #eeeeee;
+    width: 95%;
+    height: 15%;
+}
+
+.btnkart {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+		font-size: 1vw;
+}
+
+
+
+/* Kartochka */
+
+
+/* Catalog */
+
+
+/* Registr */
+
+.registr{
+	margin: auto;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-top: 2%;
+	width: 70%;
+}
+
+.alladove{
+	margin-bottom: 10%;
+}
+
+.regall{
+	background-color:#ffffff;
+	width: 40%;
+	aspect-ratio: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	border-radius: 30px;
+}
+
+.regall label{
+	font-size: 1.8vw;
+	width: 75%;
+	margin: 2%;
+	text-align: left;
+}
+.regall input{
+	width: 75%;
+	font-size: 1.3vw;
+	border: 3px solid #eeeeee;
+}
+.regall h1{
+	font-size: 3.2vw;
+}
+.regall button{
+	width: 77%;
+	margin-top: 3%;
+	font-size: 1.8vw;
+	border: solid 2px #eeeeee;
+	background-color: #eeeeee;
+	border-radius: 8px;
+}
+
+.regtop{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 5%;
+}
+.registrimg{
+	width: 10%;
+	aspect-ratio: 1;
+	margin: 2%;
+	/* border: 2px solid #eeeeee; */
+}
+
+.login{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+}
+
+/* footer */
+
+.flexftr {
+	display: flex;
+	width: 100%;
+	justify-content: center;
+	align-items: center;
+	margin-top: 1%;
+}
+
+.ftr {
+	display: flex;
+	width: 70%;
+	justify-content: space-between;
+	align-items: center;
+	background-color: #ffffff;
+	padding: 15px 0;
+	border-radius: 20px 20px 0 0;
+}
+
+.ftrdivmini {
+	display: flex;
+	width: 25%;
+	justify-content: center;
+	align-items: center;
+}
+
+.imglogo {
+	width: 40%;
+	background-image: url("/IMG/Ava.png");
+	background-position: center;
+	background-size: contain;
+	background-repeat: no-repeat;
+	aspect-ratio: 1;
+}
+
+.imglogoup {
+	width: 40%;
+	background-image: url("/IMG/up.png"); 
+	background-position: center;
+	background-size: contain;
+	background-repeat: no-repeat;
+	aspect-ratio: 1;
+}
+
+.upbtn {
+	width: 30%;
+}
+
+.upbtn img {
+	width: 100%;
+}
+
+.ftrdivbig {
+	display: flex;
+	width: 40%;
+	justify-content: center;
+	align-items: center;
+}
+
+.imgsocseti1 {
+	width: 100%;
+}
+
+.imgsocseti2 {
+	width: 100%;
+}
+
+.imgsocseti3 {
+	width: 100%;
+	margin-left: 8px;
+}
+
+.imgsocseti1 img {
+	width: 80px;
+}
+
+.imgsocseti2 img {
+	width: 100px
+}
+
+.imgsocseti3 img {
+	width: 100px;
+}
+
+.a {
+	padding: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
